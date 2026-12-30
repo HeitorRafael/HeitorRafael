@@ -44,11 +44,11 @@ Sou tecnólogo em **Análise e Desenvolvimento de Sistemas (FATEC, jun/2026)** e
 
 <div align="center">
 
-<a href="https://github.com/HeitorRafael/Portfolio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HeitorRafael&repo=Portfolio&theme=tokyonight&hide_border=true" alt="Portfolio" /></a>
-<a href="https://github.com/HeitorRafael/Auto-Zap"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HeitorRafael&repo=Auto-Zap&theme=tokyonight&hide_border=true" alt="Auto-Zap" /></a>
+<a href="https://github.com/HeitorRafael/Portfolio"><img src="https://img.shields.io/badge/%F0%9F%8C%90%20Portfolio-heitordelfino.vercel.app-238636?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://github.com/HeitorRafael/Auto-Zap"><img src="https://img.shields.io/badge/%F0%9F%92%AC%20Auto--Zap-WhatsApp%20para%20pequenos%20neg%C3%B3cios-238636?style=for-the-badge" alt="Auto-Zap" /></a>
 
-<a href="https://github.com/HeitorRafael/GestorDeTarefas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HeitorRafael&repo=GestorDeTarefas&theme=tokyonight&hide_border=true" alt="GestorDeTarefas" /></a>
-<a href="https://github.com/HeitorRafael/atafacil"><img src="https://github-readme-stats.vercel.app/api/pin/?username=HeitorRafael&repo=atafacil&theme=tokyonight&hide_border=true" alt="atafacil" /></a>
+<a href="https://github.com/HeitorRafael/GestorDeTarefas"><img src="https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%20GestorDeTarefas-gest%C3%A3o%20de%20tempo-1f6feb?style=for-the-badge" alt="GestorDeTarefas" /></a>
+<a href="https://github.com/HeitorRafael/atafacil"><img src="https://img.shields.io/badge/%F0%9F%93%9D%20atafacil-atas%20com%20IA-8957e5?style=for-the-badge" alt="atafacil" /></a>
 
 </div>
 
@@ -86,8 +86,8 @@ Cada projeto está sendo finalizado um a um, até ficar minimamente utilizável 
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=HeitorRafael&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true" alt="Estatísticas do GitHub" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HeitorRafael&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" alt="Linguagens mais usadas" />
+<img src="https://img.shields.io/github/followers/HeitorRafael?style=for-the-badge&color=238636&label=Seguidores" alt="Seguidores no GitHub" />
+<img src="https://img.shields.io/github/stars/HeitorRafael?style=for-the-badge&color=d29922&label=Estrelas" alt="Estrelas no GitHub" />
 
 <br/>
 
